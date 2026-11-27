@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HearthLedger — the household budget book</title>
+<meta name="description" content="HearthLedger keeps one household's whole month in view: income, spending by category, savings goals, bills and a monthly report.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect x='2' y='2' width='36' height='36' rx='9' fill='%23234434'/%3E%3Cpath d='M20 9 L31 19 H26 V30 H14 V19 H9 Z' fill='%23faf6ef'/%3E%3Crect x='17.4' y='23' width='5.2' height='7' rx='1' fill='%23e8a13c'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="#/">
+      <svg class="brand-mark" viewBox="0 0 40 40" width="36" height="36" aria-hidden="true">
+        <rect x="2" y="2" width="36" height="36" rx="9" fill="#234434"/>
+        <path d="M20 9 L31 19 H26 V30 H14 V19 H9 Z" fill="#faf6ef"/>
+        <rect x="17.4" y="23" width="5.2" height="7" rx="1" fill="#e8a13c"/>
+      </svg>
+      <span class="brand-name">HearthLedger</span>
+      <span class="brand-tag">the household budget book</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#/">Overview</a>
+      <a href="#/income">Income</a>
+      <a href="#/spending">Spending</a>
+      <a href="#/goals">Savings goals</a>
+      <a href="#/bills">Bills</a>
+      <a href="#/reports">Reports</a>
+    </nav>
+  </div>
+</header>
+<main id="view" class="wrap"></main>
+<footer class="site-foot">
+  <div class="wrap foot-in">
+    <p><strong>HearthLedger</strong> — a small, honest budget book for one household. Figures shown are the Rivera household&rsquo;s sample books for 2026; your own entries save only in this browser.</p>
+    <p><button class="linklike" id="resetData">Reset sample data</button> · Works offline · No account, no tracking, nothing leaves this browser.</p>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
